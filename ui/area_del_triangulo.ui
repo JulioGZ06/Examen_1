@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>682</width>
+    <height>507</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ================================================
+   VENTANA DE DIÁLOGO PRINCIPAL (QDialog)
+================================================= */
+QDialog {
+    background-color: #f4f6f9; /* Gris claro moderno y limpio */
+    color: #1e293b;            /* Texto gris oscuro/azulino elegante */
+    font-family: &quot;Segoe UI&quot;, &quot;Helvetica Neue&quot;, Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* ================================================
+   CAMPOS DE TEXTO (QLineEdit)
+================================================= */
+QLineEdit {
+    background-color: #ffffff;
+    border: 2px solid #e2e8f0; /* Borde sutil */
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #0f172a;
+    font-size: 13px;
+}
+
+/* Estado de Enfoque - ¡Muy llamativo al hacer clic! */
+QLineEdit:focus {
+    border: 2px solid #3b82f6; /* Azul eléctrico vibrante */
+    background-color: #ffffff;
+}
+
+/* ================================================
+   BOTONES LLAMATIVOS (QPushButton)
+================================================= */
+QPushButton {
+    background-color: #2563eb; /* Azul rey muy profesional y vivo */
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Efecto Hover (Pasar el mouse por encima) */
+QPushButton:hover {
+    background-color: #1d4ed8; /* Azul un poco más oscuro */
+}
+
+/* Efecto Pressed (Al hacer clic) */
+QPushButton:pressed {
+    background-color: #1e40af;
+}
+
+/* Estado Deshabilitado por si controlas flujos */
+QPushButton:disabled {
+    background-color: #cbd5e1;
+    color: #94a3b8;
+}
+
+/* ================================================
+   ETIQUETAS DE TEXTO (QLabel)
+================================================= */
+QLabel {
+    background-color: transparent;
+    color: #334155; /* Gris pizarra legible */
+    font-size: 13px;
+}
+
+/* Tip para títulos: Si creas un QLabel y en Qt Designer */
+/* le pones en su propiedad 'objectName' algo que termine en 'titulo' */
+QLabel[objectName$=&quot;titulo&quot;] {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0f172a; /* Texto más oscuro y pesado */
+    margin-bottom: 4px;
+}
+
+/* Etiqueta de resultados destacados */
+QLabel#lbl_resultado {
+    background-color: #eff6ff; /* Fondo azul claro tipo alerta/tarjeta */
+    border: 1px solid #bfdbfe;
+    border-radius: 6px;
+    padding: 10px;
+    color: #1e40af;            /* Texto azul oscuro contrastante */
+    font-weight: 500;
+}</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>230</x>
+     <y>0</y>
+     <width>261</width>
+     <height>101</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Area de un Triangulo</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_2">
+   <property name="geometry">
+    <rect>
+     <x>220</x>
+     <y>110</y>
+     <width>55</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Base:</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_base">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>100</y>
+     <width>131</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QLabel" name="label_3">
+   <property name="geometry">
+    <rect>
+     <x>210</x>
+     <y>150</y>
+     <width>61</width>
+     <height>16</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>-1</pointsize>
+    </font>
+   </property>
+   <property name="text">
+    <string>Altura:</string>
+   </property>
+  </widget>
+  <widget class="QLineEdit" name="txt_altura">
+   <property name="geometry">
+    <rect>
+     <x>300</x>
+     <y>150</y>
+     <width>131</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="btn_calcular">
+   <property name="geometry">
+    <rect>
+     <x>320</x>
+     <y>210</y>
+     <width>93</width>
+     <height>28</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>calcular</string>
+   </property>
+  </widget>
+  <widget class="QLabel" name="lbl_resultado">
+   <property name="geometry">
+    <rect>
+     <x>110</x>
+     <y>300</y>
+     <width>501</width>
+     <height>111</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>...</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignCenter</set>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

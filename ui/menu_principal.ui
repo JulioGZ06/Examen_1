@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>632</width>
+    <height>279</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* ================================================
+   VENTANA PRINCIPAL Y CONTENEDORES
+================================================= */
+QMainWindow {
+    background-color: #f3f4f6; /* Gris claro moderno y tecnológico */
+}
+
+QWidget {
+    background-color: #f3f4f6;
+    color: #1f2937; /* Gris oscuro de alto contraste para legibilidad */
+    font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, &quot;Arial&quot;, sans-serif;
+    font-size: 13px;
+}
+
+/* Tarjetas, diálogos o marcos internos */
+QDialog, QFrame {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+/* ================================================
+   BARRA DE MENÚS (QMenuBar) - ¡Llamativa!
+================================================= */
+QMenuBar {
+    background-color: #ffffff;
+    border-bottom: 2px solid #6366f1; /* Línea vibrante inferior (Azul Índigo) */
+    padding: 4px 6px;
+    font-weight: 600;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 6px 12px;
+    border-radius: 4px;
+    color: #4b5563;
+    margin-right: 4px;
+}
+
+QMenuBar::item:selected {
+    background-color: #eef2ff; /* Fondo azul brillante muy suave */
+    color: #4f46e5;            /* Texto azul eléctrico */
+}
+
+QMenuBar::item:pressed {
+    background-color: #e0e7ff;
+    color: #4338ca;
+}
+
+/* ================================================
+   MENÚS DESPLEGABLES (QMenu)
+================================================= */
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 6px 0px;
+    /* Efecto de sombra simulado por bordes */
+}
+
+QMenu::item {
+    padding: 6px 30px 6px 24px;
+    border: 1px solid transparent;
+    color: #374151;
+}
+
+QMenu::item:selected {
+    background-color: #4f46e5;      /* Fondo azul eléctrico llamativo */
+    color: #ffffff;                 /* Texto blanco para contrastar */
+    border-radius: 0px;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #e5e7eb;
+    margin: 6px 12px;
+}
+
+/* ================================================
+   CAMPOS DE ENTRADA (QLineEdit)
+================================================= */
+QLineEdit {
+    background-color: #ffffff;
+    border: 2px solid #d1d5db;
+    border-radius: 6px;
+    padding: 6px 10px;
+    color: #1f2937;
+    font-weight: 500;
+}
+
+/* Efecto de enfoque súper llamativo */
+QLineEdit:focus {
+    border: 2px solid #06b6d4; /* Borde cian brillante */
+    background-color: #ffffff;
+}
+
+/* ================================================
+   BOTONES PRINCIPALES (QPushButton) - Alto Impacto
+================================================= */
+QPushButton {
+    background-color: #4f46e5; /* Azul eléctrico */
+    color: #ffffff;
+    border: 1px solid #4f46e5;
+    border-radius: 6px;
+    padding: 8px 16px;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase; /* Hace el botón más imponente */
+}
+
+QPushButton:hover {
+    background-color: #4338ca; /* Azul más oscuro al pasar el mouse */
+    border-color: #4338ca;
+}
+
+QPushButton:pressed {
+    background-color: #3730a3;
+    padding-top: 9px; /* Simula efecto de hundido */
+    padding-bottom: 7px;
+}
+
+/* ================================================
+   ETIQUETAS (QLabel)
+================================================= */
+QLabel {
+    background-color: transparent;
+    color: #374151;
+    font-weight: 500;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>632</width>
+     <height>38</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuprimer_parcial">
+    <property name="title">
+     <string>primer parcial</string>
+    </property>
+    <addaction name="actionArea_del_triangulo"/>
+    <addaction name="actionArea_del_rectangulo"/>
+    <addaction name="actionArea_de_un_circulo"/>
+    <addaction name="separator"/>
+    <addaction name="actionSalir"/>
+   </widget>
+   <addaction name="menuprimer_parcial"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionArea_del_triangulo">
+   <property name="text">
+    <string>Area del triangulo</string>
+   </property>
+  </action>
+  <action name="actionArea_del_rectangulo">
+   <property name="text">
+    <string>Area del rectangulo</string>
+   </property>
+  </action>
+  <action name="actionArea_de_un_circulo">
+   <property name="text">
+    <string>Area de un circulo</string>
+   </property>
+  </action>
+  <action name="actionSalir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
